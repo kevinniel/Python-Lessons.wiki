@@ -1,6 +1,6 @@
 Bases
 
-1 - définir une variable et lui attribuer un nombre. Afficher cet variable
+1 - définir une variable et lui attribuer un nombre. Afficher cette variable
 
 2 - définir 2 variables : 1 contenant un age en nombre et l'autre contenant votre prénom. Créez une troisième variable qui devra contenir la phrase suivante : 
         "Je suis [NOM] et j'ai [AGE] ans."
