@@ -10,7 +10,7 @@
 3 - Soit la variable x = "anticonstitutionnellement". A l'aide d'une boucle for, afficher les lettres présentes dans x.
 
 
-4 - Soit la liste suivante : x = `[`[1, 2, 3], [4, 5, 6], [7, 8, 9`]`]. parcourez l'ensemble pour afficher tous les nombres
+4 - Soit la liste suivante : x = `[[1, 2, 3], [4, 5, 6], [7, 8, 9]`]. parcourez l'ensemble pour afficher tous les nombres
 
 
 5 - Soit la liste suivante : x = [1,10,20,30,40,50]. Définissez a et b, 2 variables prenant chacune la sommu des nombres de la liste x. Les 2 sommes doivent être calculées différemment. Afficher a et b
